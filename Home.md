@@ -11,6 +11,6 @@ This was an experimental version using previews of [.NET Core](https://dotnet.mi
 The experimental app was used on a number of module meetings.
 During these meetings, experiences was collected and the app was successively improved.
 
-When Microsoft released the first [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) version for [Web Assembly](https://webassembly.org/) version, a new production version was developed and all code was made open source.
+When Microsoft released the first [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) version for [Web Assembly](https://webassembly.org/), a new production version was developed and all code was made open source.
 The cloud version was first intended as a demo clock only. Due to user requests, the cloud version now is a real alternative to a local running server.
 
