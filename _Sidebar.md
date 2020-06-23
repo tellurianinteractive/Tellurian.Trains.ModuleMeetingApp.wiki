@@ -1,3 +1,3 @@
 # Contribute
-Fork the repository and contribute to the development.
+Fork the source code repository and contribute to the development.
 Pull request are welcome.
