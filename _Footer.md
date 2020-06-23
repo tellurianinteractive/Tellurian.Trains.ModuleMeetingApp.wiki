@@ -1,0 +1,1 @@
+© Tellurian Interactive AB - 2018-2020
