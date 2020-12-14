@@ -1,5 +1,5 @@
 The app can also be run locally. 
-The advantage of running locally is that sound and that TCP-support for MR-Clock can be activated.
+The advantage of running locally is that sound and TCP-support for MR-Clock can be activated.
 Currently, only source code distribution is supported. 
 
 You need a computer that is connected to a local Wi-fi.
