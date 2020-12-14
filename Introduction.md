@@ -1,5 +1,5 @@
 ## Background
-Some module meetings run model trains according to schedules. To make schedules look realistic, the clock normally runs 4-6 times faster than real time. This has to do with that the length of track stretches is much shorter than it would be in correct scale.
+Some module meetings run model trains according to schedules. To make schedules look realistic, the clock normally runs 4-6 times faster than real time. This has to do with that the length of track stretches is much shorter than it would be in correct scale. For this we need a **fast clock**.
 
 ## The Idea
 Why yet another fast clock? 
