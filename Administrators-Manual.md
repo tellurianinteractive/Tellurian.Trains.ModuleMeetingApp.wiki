@@ -1,4 +1,3 @@
-# Administrators manual
 This manual describes what the clock administrator has to know and what to tell the other participants. 
 The manual is valid for both cloud- and local version. 
 To running clock locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/blob/master/INSTALLATION.md).
