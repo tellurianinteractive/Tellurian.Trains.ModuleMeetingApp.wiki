@@ -1,5 +1,3 @@
-## Frequently Asked Questions
-
 **Can anyone stop and start the clock?**
 
 Its up to the *clock administrator* to decide. 
