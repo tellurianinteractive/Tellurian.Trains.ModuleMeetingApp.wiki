@@ -109,7 +109,7 @@ You can also retrieve Swagger documentation at:
 ```
 
 ## Get clock settings
-> **NOTE** From *Clock App* release 2.5.3 this action requires *administrator password*
+> **NOTE** From *Clock App* release 2.5.3 this action requires *administrator password*.
 
     GET https://{server}/api/clocks/{clock}/settings?password={adminPassword}
 ```json
