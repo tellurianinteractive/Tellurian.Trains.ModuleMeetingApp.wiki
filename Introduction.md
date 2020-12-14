@@ -11,12 +11,12 @@ Users should easy see the state of the clock; time, stopped, running game or rea
 
 ## Goals
 - **Make it easier to work with clocks at meetings** – 
-Easiest way is to use the *cloud version* that is always available at no cost.
+Easiest way is to use the [*cloud version*](http://telluriantrainsclocksappserver.azurewebsites.net/) that is always available at no cost.
 - **Make the clock client app accessible to all users** – 
 Runs in any device with a modern web browser and is installable on the start screen.
 It is possible to administer the clock from any device.
 - **Have more features than any other clock** – 
-For example the pause-function, that the administrator can configure,
+For example operating day that works past midnight and the pause-function, that the administrator can configure,
 and that stops the clock at a configured time
 displaying a reason for stopping.
 - **Support several languages** -
@@ -32,7 +32,7 @@ everything is open source and development tools are free.
 ## History
 The development of the fast clock app started 2018. 
 This was an experimental version using previews of [.NET Core](https://dotnet.microsoft.com/) and [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor).
-The experimental app was used on a number of module meetings.  
+The experimental app was used on a number of module meetings.
 During these meetings, experiences was collected and the app was successively improved.
 
 When Microsoft released the first [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) version for [Web Assembly](https://webassembly.org/) in May 2020, a new production version was developed and all code was made open source.
