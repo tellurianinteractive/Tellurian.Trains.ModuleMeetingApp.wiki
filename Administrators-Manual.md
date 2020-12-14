@@ -1,6 +1,6 @@
 This manual describes what the clock administrator has to know and what to tell the other participants. 
 The manual is valid for both cloud- and local version. 
-To running clock locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/Wiki/Installation).
+To running clock locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/Wiki/Local-Installation).
 
 ## Demo clock
 The application has a *Demo clock* for demonstration and testing purposes.
