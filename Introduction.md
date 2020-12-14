@@ -4,8 +4,8 @@ Some module meetings run model trains according to schedules. To make schedules 
 ## The Idea
 Why yet another fast clock? 
 Other clocks have some limitations in functions and user interaction that this app tries to overcome. 
-The main ideas was that the clock should be available using standard web technologies instead of specific apps to install. 
-The ideas is that any permitted user should be able to stop, start and administrer the clock from anywhere. 
+The main idea was that the clock should be available using standard web technologies instead of specific apps to install. 
+Any permitted user should be able to stop, start and administrer the clock from anywhere. 
 
 Users should easy see the state of the clock; time, stopped, running game or real time.  It should also support common use cases like handling pauses, displaying messages, and who are using the clock etc. Last but not least it should display everything in the users preferred language.
 
