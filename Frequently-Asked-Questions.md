@@ -1,3 +1,13 @@
+**Is there only a Demo clock?**
+No, you can create and name new clocks. Follow these steps:
+1. Start the [**App**](https://telluriantrainsclocksappserver.azurewebsites.net/)
+2. Select **Register** in the menu.
+3. Enter your name, and *password* as password.
+4. Select Demo clock and click **Save**. Now you are an administrator of the *Demo* clock.
+5. Select **Clock administration** in the menu.
+6. Give the clock a new name and new passwords.
+7. Click **Apply**. Now you are an administrator of your own clock!
+
 **Can anyone stop and start the clock?**
 
 Its up to the *clock administrator* to decide. 
