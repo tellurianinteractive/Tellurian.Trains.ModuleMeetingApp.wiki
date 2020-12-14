@@ -16,9 +16,8 @@ Easiest way is to use the [*cloud version*](http://telluriantrainsclocksappserve
 Runs in any device with a modern web browser and is installable on the start screen.
 It is possible to administer the clock from any device.
 - **Have more features than any other clock** – 
-For example operating day that works past midnight and the pause-function, that the administrator can configure,
-and that stops the clock at a configured time
-displaying a reason for stopping.
+The clock has some unique features to make administration and usage easier, 
+see the [*Administrator manual*](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/Administrators-Manual) for details.
 - **Support several languages** -
 currently English (default), German, Dutch, Polish, Danish, Swedish and Norwegian. 
 At a meeting, each user selects their language of choice.
