@@ -13,7 +13,7 @@ But if your language is missing or you think that the translation to your langua
 don't hesitate to contribute.
 
 ## Use the *Clock API* to integrate the clock with other applications
-The Clock App API easy to use and is [well documented](API). 
+The Clock App API easy to use and is [well documented](API-Guidelines). 
 
 ## Tell about how you use the *Clock App*
 Examples from real usage is a good way to spread the message about the *Clock App* and its benefits.
