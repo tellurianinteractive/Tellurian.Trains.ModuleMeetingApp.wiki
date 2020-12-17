@@ -2,11 +2,9 @@
 
 No, you can create and name new clocks. Follow these steps:
 1. Start the [**App**](https://telluriantrainsclocksappserver.azurewebsites.net/).
-2. Select **Register** in the menu.
-3. Enter your name, and *password* as password.
-4. Select Demo clock and click **Save**. Now you are an administrator of the *Demo* clock.
-5. Select **Clock administration** in the menu.
-6. Give the clock a new name and new passwords.
+2. Select **Clock administration** in the menu.
+3. Click **Create New** and you get suggestions for the new clock name and passwords.
+6. Change the settings that you want.
 7. Click **Apply**. Now you are an administrator of your own clock!
 
 **Can anyone stop and start the clock?**
