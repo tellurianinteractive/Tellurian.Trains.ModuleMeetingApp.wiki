@@ -29,7 +29,7 @@ Also, only the *clock administrator* can restart the clock after a *pause*.
 
 Any person can create a new clock with a unique name,
 and become *administrator* of that clock.
-Each such clock runs completley independent from each other.
+Each such clock runs completely independent from each other.
 It is recommended to always create a new clock at any meeting,
 and not use the *Demo* clock.
 
