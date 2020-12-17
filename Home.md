@@ -19,7 +19,7 @@ It is possible to administer the clock from any device.
 The clock has some unique features to make administration and usage easier, 
 see the [*Administrator manual*](Administrators-Manual) for details.
 - **Support several languages** -
-currently English (default), German, Dutch, Polish, Danish, Swedish and Norwegian. 
+currently English (default), German, Dutch, Polish, Czech, Danish, Swedish and both Norwegian variants. 
 At a meeting, each user selects their language of choice.
 - **Integrate the clock in other applications** – 
 Open WEB API for all clock functions.
