@@ -1,20 +1,18 @@
-> The **current version** valid from app version 2.4.x. This version has removed the need for an *apiKey* and only uses clock passwords to control access.
-> Therefore API is incompatible with previous version. Old clients 2.3.x an older will not work correctly.
-
-The API is intended for supporting many clock instances running in parallel. 
+You fetch the time by repeately calling the API with clock name specified.
+To fetch the time does *not* require a user name nor a password.
 
 In order to react on clock status changes, for example start/stop, pause, messages etc, it is recommended to fetch the status (time) at maximum two seconds interval.
-The *Clock App* fetches status with two-second interval, which seems enough to react to changes fast enough.
+The *Clock Client App* fetches status with two-second interval, which seems enough to react to changes fast enough.
 
 Any action that modify the clocks state required the *clocks administrator password*. Some some functions are also permitted using the *clocks user password*.
 All calls that requires password returns *Unauthorized* when no or incorrect *password* is provided.
-The clocks administrator and user passwords can be set when a new clock instance is created.
+The clock's administrator must be set when a new clock instance is created.
 
-The API is English-only. Clients has the responsibility to translate to other languages.
+The API is English-only. Clients has the responsibility to translate to other languages. 
+The *Clock Client App* is an example of doing this.
 
 The {*clock*} placeholder in the url:s is the name of the clock instance. 
 If you request a non-existing clock you get *Not Found*. 
-Only an administrator can create a new clock instance.
 
 The {*server*} placeholder in the url:s represents a name or ip-address with an optional port number,
 for examle *192.168.0.182:5001* or *telluriantrainsclocksappserver.azurewebsites.net*
