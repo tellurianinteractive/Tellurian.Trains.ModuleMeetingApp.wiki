@@ -12,6 +12,9 @@ The app already supports many languages.
 But if your language is missing or you think that the translation to your language can be improved,
 don't hesitate to contribute.
 
+## Help fixing an *issue*
+Look in the [issues list](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/issues) if there are something you can fix. 
+
 ## Use the *Clock API* to integrate the clock with other applications
 The Clock App API easy to use and is [well documented](API-Guidelines). 
 
