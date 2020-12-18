@@ -1,4 +1,7 @@
-You fetch the time by repeately calling the API with clock name specified.
+
+
+## Usage
+You fetch the time by repeatedly calling the API with clock name specified.
 To fetch the time does *not* require a user name nor a password.
 
 In order to react on clock status changes, for example start/stop, pause, messages etc, it is recommended to fetch the status (time) at maximum two seconds interval.
@@ -11,13 +14,22 @@ The clock's administrator must be set when a new clock instance is created.
 The API is English-only. Clients has the responsibility to translate to other languages. 
 The *Clock Client App* is an example of doing this.
 
-The {*clock*} placeholder in the url:s is the name of the clock instance. 
-If you request a non-existing clock you get *Not Found*. 
+## Placeholders
+The placeholders are the data you replace with your data. 
 
-The {*server*} placeholder in the url:s represents a name or ip-address with an optional port number,
+* The {*server*} placeholder in the url:s represents a name or ip-address with an optional port number,
 for examle *192.168.0.182:5001* or *telluriantrainsclocksappserver.azurewebsites.net*
-
-You can also retrieve Swagger documentation at:
+* The {*clock*} placeholder in the url:s is the name of the clock instance. 
+If you request a non-existing clock you get *Not Found*. 
+* The {*userPassword*} placeholder you replace with the *user- or administrator password*.
+* The {*adminPassword*} placeholder you replace with the *administrator password*.
+* The {*userOrStationName*} placeholder you replace with a suitable name that describes your client user.
+* The {*reason*} placeholder must be one of the predefined values.
+ 
+## Getting Open API metadata
+The API follows the [Open API specifcation](https://www.openapis.org/).
+Most development tools support this, which makes it easier to consume ang later update if the API changes.
+You can retrieve *Open API* medadata that is a machine readable API specification:
 
     GET https://{server}/swagger
 
