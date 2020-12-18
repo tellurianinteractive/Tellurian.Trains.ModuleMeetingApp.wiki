@@ -9,7 +9,7 @@ The *Clock Client App* fetches status with two-second interval, which seems enou
 
 Any action that modify the clocks state required the *clocks administrator password*. Some some functions are also permitted using the *clocks user password*.
 All calls that requires password returns *Unauthorized* when no or incorrect *password* is provided.
-The clock's administrator must be set when a new clock instance is created.
+The clock's *administrator password* must be set when a new clock instance is created.
 
 The API is English-only. Clients has the responsibility to translate to other languages. 
 The *Clock Client App* is an example of doing this.
