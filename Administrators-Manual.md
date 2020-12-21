@@ -56,11 +56,12 @@ To access the clock locally, see separate documentation [Installation](https://g
 1. Go to the **Clock** page.
 1. Click on **Show more** and verify that it is the correct clock name your are displaying.
 
-## Let other apps access the clock
-Also users that have other apps that uses the API must know at least the *clock name*.
-
 **NOTE** that all items on the **Settings** page is stored locally in your browsers *local storage* to 
 remember your settings when you start the app the next time. NO registration data is stored on the server.
+
+## Let other apps access the clock
+Also users that have other apps that uses the API must know at least the *clock name*.
+If you also give them the *user password*, the other app will also be able to stop and start the clock.
 
 ## Stopping and starting clock during game
 Sometimes something happens that request the clock to be stopped. 
