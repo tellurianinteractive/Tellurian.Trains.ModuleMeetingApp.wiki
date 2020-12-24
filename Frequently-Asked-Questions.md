@@ -14,7 +14,7 @@ Without setting a *user password*, anyone can stop and start the clock.
 
 There are two password for a clock: 
 the *administrator password* that only the *clock administrators* should know, and
-the *user password* that the administrator can decide to tell only those user
+the *user password* that the administrator can decide to tell only those users
 that may stop and restart the clock.
 
 Regardless of if the *user password* is set or not, 
