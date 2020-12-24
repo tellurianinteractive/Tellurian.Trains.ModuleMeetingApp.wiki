@@ -1,4 +1,4 @@
-**Is there only a Demo clock?**
+### Is there only a Demo clock?
 
 No, you can create and name new clocks. Follow these steps:
 1. Start the [**App**](https://telluriantrainsclocksappserver.azurewebsites.net/).
@@ -7,7 +7,7 @@ No, you can create and name new clocks. Follow these steps:
 6. Change the settings that you want.
 7. Click **Apply**. Now you are an administrator of your own clock!
 
-**Can anyone stop and start the clock?**
+### Can anyone stop and start the clock?
 
 Its up to the *clock administrator* to decide. 
 
@@ -19,13 +19,13 @@ If the *clock administrator* sets the *user password*,
 only users that the *clock administrator* tells that password
 may register it in order to stop and start the clock. 
 
-Without a *user password*, anyone can stop and start the clock.
+Without setting a *user password*, anyone can stop and start the clock.
 
 Regardless of if the *user password* is set or not, 
 only the *clock administrator* can initially start the clock.
 Also, only the *clock administrator* can restart the clock after a *pause*.
 
-**What if we want several clocks at the same time?**
+### What if we want to use several clocks at the same time?
 
 Any person can create a new clock with a unique name,
 and become *administrator* of that clock.
@@ -34,11 +34,11 @@ It is recommended to always create a new clock at any meeting,
 and not use the *Demo* clock.
 
 User can se available clocks and select which clock to display in the app.
-This is made on the *Registration* page in the app.
+This is made on the *Settings* page in the app.
 Once saved, the app remembers the selected clock next time
 the user starts the app in the same browser.
 
-**My clock has disappeard!**
+### My clock has disappeared!
 
 The *cloud version* runs in a free hosting site and becomes
 inactive after some time.
@@ -48,7 +48,7 @@ Clocks also disappears after an update of the *cloud version*.
 As long as any *client* is active, the *cloud version*
 will also be active.
 
-**We want to use other clocks!**
+### We want to use other clocks!
 
 First, reconsider the need for other clocks. This clock:
 - runs on any device with a modern web browser.
@@ -61,22 +61,21 @@ For example, integrations has already been made with JMRI.
 - If you have *MR Clock* clients, run the *Clock Server App* locally. 
 It has built in support for *MR Clock* clients.
 
-Integrating *analouge clocks* is possibe. 
+Integrating *analogue clocks* is possible. 
 These clocks ticks by sending electrical pulses for each minute.
 When resetting time when starting a new game, *fast pulsing*
 the clock to the start time must be considered.
 
-**It's not working!**
+### It's not working!
 
-The **Clock App** has been througly tested and used at meetings without
+The **Clock App** has been thoroughly tested and used at meetings without
 any problems.
-
 If you have trouble getting it to work, it is probably caused by some
 mistake you made. Please, consult the documentation again.
 
 An *real* error is often indicated in bottom of the web browser window.
 The *error* is often logged in the *console* window of the web browsers
-develompent tools.
+development tools.
 
 If you find that the **Clock App** misbehaves, you are welcome open an issue at
 [the Clock App GitHub repository](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp).
