@@ -10,16 +10,12 @@ No, you can create and name new clocks. Follow these steps:
 ### Can anyone stop and start the clock?
 
 Its up to the *clock administrator* to decide. 
+Without setting a *user password*, anyone can stop and start the clock.
 
 There are two password for a clock: 
 the *administrator password* that only the *clock administrators* should know, and
-the *user password* that none, some or all users may know.
-
-If the *clock administrator* sets the *user password*,
-only users that the *clock administrator* tells that password
-may register it in order to stop and start the clock. 
-
-Without setting a *user password*, anyone can stop and start the clock.
+the *user password* that the administrator can decide to tell only those user
+that may stop and restart the clock.
 
 Regardless of if the *user password* is set or not, 
 only the *clock administrator* can initially start the clock.
