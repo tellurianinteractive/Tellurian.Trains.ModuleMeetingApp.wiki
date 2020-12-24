@@ -27,11 +27,34 @@ If you request a non-existing clock you get *Not Found*.
 * The {*reason*} placeholder must be one of the predefined values.
  
 ## Getting Open API metadata
+> Changed from version 2.6.0
+
 The API follows the [Open API specifcation](https://www.openapis.org/).
 Most development tools support this, which makes it easier to consume ang later update if the API changes.
 You can retrieve *Open API* medadata that is a machine readable API specification:
 
-    GET https://{server}/swagger
+    GET https://{server}/openapi/v2/openapi.json
+
+You can also retrieve a documentation page of the API by opening the following link in your browser:
+
+    https://{server}/openapi
+
+Go to the [cloud version API documentation page](https://telluriantrainsclocksappserver.azurewebsites.net/openapi).
+## Error handling
+> New from version 2.6.0
+
+At any error, the API returns an *error message* with a detailed description of what went wrong and some help to solve it.
+```json
+{
+    "statusCode": 404,
+    "documentationLink": "https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/API-Guidelines",
+    "messages": [
+        "Clock demo2 does not exist. ",
+        "Use '/api/avaliable' to find which clocks that currently exists.",
+        "See documentation how to create a new clock."
+    ]
+}
+```
 
 ## Get avaliable clocks
     GET https://{server}/api/clocks/available
