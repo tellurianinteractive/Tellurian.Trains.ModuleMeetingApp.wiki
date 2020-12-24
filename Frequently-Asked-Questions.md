@@ -16,6 +16,7 @@ There are two password for a clock:
 the *administrator password* that only the *clock administrators* should know, and
 the *user password* that the administrator can decide to tell only those users
 that may stop and restart the clock.
+A user must also provide a *reason* why the clock is stopped.
 
 Regardless of if the *user password* is set or not, 
 only the *clock administrator* can initially start the clock.
