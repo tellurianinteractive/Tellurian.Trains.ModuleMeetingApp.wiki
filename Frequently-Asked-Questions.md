@@ -46,7 +46,7 @@ As long as any *client* is active, the *cloud version*
 will also be active.
 
 ### We want to run the server locally
-There are a few reasons to run the clock locally:
+There are a few reasons to [run the clock locally](Local-Installation):
 * Bad mobile internet coverage in the hall. This requires a local server and a Wi-Fi-network.
 * Support for MR-Clock clients. When run locally, you can activate MR-Clock TCP-support.
 * Sound when starting and stopping clock. 
