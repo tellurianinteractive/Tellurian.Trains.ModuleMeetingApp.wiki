@@ -45,6 +45,17 @@ Clocks also disappears after an update of the *cloud version*.
 As long as any *client* is active, the *cloud version*
 will also be active.
 
+### We want to run the server locally
+There are a few reasons to run the clock locally:
+* Bad mobile internet coverage in the hall. This requires a local server and a Wi-Fi-network.
+* Support for MR-Clock clients. When run locally, you can activate MR-Clock TCP-support.
+* Sound when starting and stopping clock. 
+
+> NOTE: A drawback running the clock locally usually is that mobile devices have to use the local Wi-Fi
+which disable the user's internet access. 
+Most mobile phones cannot use local Wi-Fi and mobile internet at the same time
+
+
 ### We want to use other clocks!
 
 First, reconsider the need for other clocks. This clock:
