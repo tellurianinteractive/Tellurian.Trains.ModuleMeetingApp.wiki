@@ -2,7 +2,7 @@
 First, reconsider the need for other clocks. The provided clock app:
 - runs on any device with a modern web browser.
 - has a number of features that are not supported on other clocks.
-- has support for the most common FREMO languages.
+- has support for the most common FREMO member languages.
 
 If you still want to use other clocks there are a number of options:
 - Integrate the other clock by getting time/status from the open API. 
