@@ -1,4 +1,21 @@
+## Integration
+First, reconsider the need for other clocks. The provided clock app:
+- runs on any device with a modern web browser.
+- has a number of features that are not supported on other clocks.
+- has support for the most common FREMO languages.
 
+If you still want to use other clocks there are a number of options:
+- Integrate the other clock by getting time/status from the open API. 
+For example, integrations has already been made with JMRI.
+- If you have *MR Clock* clients, run the *Clock Server App* locally. 
+It has built in support for *MR Clock* clients.
+
+Integrating *analogue clocks* is possible. 
+These clocks ticks by sending electrical pulses for each minute or second.
+You have to create a device that polls the API *Clock Status* each second and check if the clock is running.
+In order know how much to advance the clock, i.e. how many pulses to generate, you need to compare the time difference between current last poll and last poll.
+When resetting time when starting a new game, *fast pulsing*
+the clock to the start time must be considered.
 
 ## Usage
 You fetch the time by repeatedly calling the API with clock name specified.
