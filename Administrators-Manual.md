@@ -18,7 +18,7 @@ Note the following about the *Demo clock*:
 ## Running the clock
 You can run the clock in two ways:
 - The *Cloud version* of the clock application is found [here](https://telluriantrainsclocksappserver.azurewebsites.net/).
-- How to access a locally running clock server is described in [Installation](Local-Installation).
+- How to run the clock server locally is described in [Installation](Local-Installation).
 
 ## Setting up a new clock
 You can create a new clock for a specific meeting. 
