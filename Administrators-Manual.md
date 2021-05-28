@@ -18,7 +18,7 @@ Note the following about the *Demo clock*:
 ## Running the clock
 You can run the clock in two ways:
 - The *Cloud version* of the clock application is found [here](https://telluriantrainsclocksappserver.azurewebsites.net/). This is the preferred way because it always up to date and requires no local installation and updates.
-- How to run the clock server locally is described in [Installation](Local-Installation). This is an option if Internet-connectivity is bad or non-existing at the meeting. Users then access the clock over local Wi-Fi.
+- How to run the clock server locally is described in [Installation](Local-Installation). This is an option if Internet-connectivity is bad or non-existing at the meeting. Users then access the clock over local Wi-Fi. You will need a computer and a router with wireless access.
 
 ## Setting up a new clock
 You can create a new clock for a specific meeting. 
