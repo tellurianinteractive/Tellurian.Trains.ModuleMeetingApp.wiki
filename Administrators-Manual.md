@@ -33,12 +33,17 @@ so it automatically becomes the selected clock for you.
 Once you have created a new a clock, its *name* is reserved. 
 If somebody else tries to register a clock with the same name to steal it, such registration is ignored.
 
-If you want to display the clock on a display, click the option to maximize time display, which improves readability.
-This also disables to start and stop that clock.
-Note that this is a local setting affecting only the clock in the current app that you run.
-Other users som the same clock name will not be affected.
-
 > NOTE: Clocks may disappear after some time of inactivity. Then you have to re-create the clock again.
+
+## Display-only mode
+If you want to display the clock on a screen/projector, click the option to *maximize time display*, which improves readability.
+This also disables to start and stop that clock.
+> NOTE that this is a local setting affecting only the clock in the current web browser that you run.
+Other users using the same clock name will not be affected. Running the clock in another web browser will not be affected. 
+
+## Language of user interface
+The language of the user interface is determined by the browsers *request language preferences*.
+How to change this, is specific for each browser vendor. 
 
 ## Let other users access the clock
 Other users can access your newly created clock in these steps:
@@ -56,7 +61,7 @@ To access the clock locally, see separate documentation [Installation](https://g
 1. Go to the **Clock** page.
 1. Click on **Show more** and verify that it is the correct clock name your are displaying.
 
-**NOTE** that all items on the **Settings** page is stored locally in your browsers *local storage* to 
+> NOTE that all items on the **Settings** page is stored locally in your browsers *local storage* to 
 remember your settings when you start the app the next time. NO registration data is stored on the server.
 
 ## Let other apps access the clock
