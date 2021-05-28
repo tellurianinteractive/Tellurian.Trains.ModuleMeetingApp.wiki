@@ -1,6 +1,10 @@
 This manual describes what the clock administrator has to know and what to tell the other participants. 
 The manual is valid for both cloud- and local version. 
-To running clock locally, see separate documentation [Installation](Local-Installation).
+
+## Options to run the clock
+The clock application consists of two parts:
+- The **server** that runs in the cloud and is always available, or can be run locally, see separate documentation [Installation](Local-Installation).
+- The **client** which is the user interface that runs in your browser. The client is a so-called *progressive web app* and can be installed so it creates an icon on your desktop on your mobile phone, tablet or computer. 
 
 ## Demo clock
 The application has a *Demo clock* for demonstration and testing purposes.
