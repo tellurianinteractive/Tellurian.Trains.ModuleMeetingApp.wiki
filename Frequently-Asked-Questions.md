@@ -41,7 +41,7 @@ In order to start/stop the clock, a user must fill in the form user **Settings**
 - The clock's administrator- or user password
 - Select the clock to display. 
 - Uncheck the *display maximized time* check box.
-Click **Save** and return to clock.
+- Click **Save** and return to clock.
 
 ### My clock has disappeared!
 
