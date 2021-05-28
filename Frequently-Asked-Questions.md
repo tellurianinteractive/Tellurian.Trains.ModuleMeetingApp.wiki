@@ -30,10 +30,18 @@ Each such clock runs completely independent from each other.
 It is recommended to always create a new clock at any meeting,
 and not use the *Demo* clock.
 
-User can se available clocks and select which clock to display in the app.
+User can see available clocks and select which clock to display in the app.
 This is made on the *Settings* page in the app.
 Once saved, the app remembers the selected clock next time
 the user starts the app in the same browser.
+
+### There is no *start* button
+In order to start/stop the clock, a user must fill in the form user **Settings**:
+- Name of user or station 
+- The clock's administrator- or user password
+- Select the clock to display. 
+- Uncheck the *display maximized time* check box.
+Click **Save** and return to clock.
 
 ### My clock has disappeared!
 
