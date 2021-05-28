@@ -6,6 +6,9 @@ The clock application consists of two parts:
 - The **server** that runs in the cloud and is always available, or can be run locally, see separate documentation [Installation](Local-Installation).
 - The **client** which is the user interface that runs in your browser. The client is a so-called *progressive web app* and can be installed so it creates an icon on your desktop on your mobile phone, tablet or computer. 
 
+You can run the clock server in two ways:
+- The *Cloud version* of the clock application is found [here](https://telluriantrainsclocksappserver.azurewebsites.net/). This is the preferred way because it always up to date and requires no local installation and updates.
+- How to run the clock server locally is described in [Installation](Local-Installation). This is an option if Internet-connectivity is bad or non-existing at the meeting. Users then access the clock over local Wi-Fi. You will need a computer and a router with wireless access.
 ## Demo clock
 The application has a *Demo clock* for demonstration and testing purposes.
 
@@ -14,11 +17,6 @@ Note the following about the *Demo clock*:
 - You cannot set a *user password*.
 - Anyone can administer this clock.
 - Never use it for real purposes.
-
-## Running the clock
-You can run the clock in two ways:
-- The *Cloud version* of the clock application is found [here](https://telluriantrainsclocksappserver.azurewebsites.net/). This is the preferred way because it always up to date and requires no local installation and updates.
-- How to run the clock server locally is described in [Installation](Local-Installation). This is an option if Internet-connectivity is bad or non-existing at the meeting. Users then access the clock over local Wi-Fi. You will need a computer and a router with wireless access.
 
 ## Setting up a new clock
 You can create a new clock for a specific meeting. 
