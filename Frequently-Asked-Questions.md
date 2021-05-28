@@ -36,7 +36,7 @@ Once saved, the app remembers the selected clock next time
 the user starts the app in the same browser.
 
 ### There is no *start* button
-In order to start/stop the clock, a user must fill in the form user **Settings**:
+In order to start/stop the clock, a user must fill in the form **Settings**:
 - Name of user or station 
 - The clock's administrator- or user password
 - Select the clock to display. 
