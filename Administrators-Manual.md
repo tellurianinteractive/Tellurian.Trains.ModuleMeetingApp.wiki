@@ -46,6 +46,7 @@ Other users using the same clock name will not be affected. Running the clock in
 ## Language of user interface
 The language of the user interface is determined by the browsers *request language preferences*.
 How to change this, is specific for each browser vendor. 
+The app support most languages used at module meetings, so each user can see and use it in their preferred language.
 
 ## Let other users access the clock
 Other users can access your newly created clock in these steps:
