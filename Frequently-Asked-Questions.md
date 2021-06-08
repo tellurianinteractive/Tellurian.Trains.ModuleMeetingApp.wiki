@@ -5,7 +5,13 @@ No, you can create and name new clocks. Follow these steps:
 2. Select **Clock administration** in the menu.
 3. Click **Create New** and you get suggestions for the new clock name and passwords.
 6. Change the settings that you want.
-7. Click **Apply**. Now you are an administrator of your own clock!
+7. Click **Save**. Now you are an administrator of your own clock!
+
+### Can users interfere with each other?
+The short answer is NO.
+Each user runs the app locally in their browser. 
+A user will see the app in their preferred language as defined by their browser settings.
+All user settings are stored locally on the user's device.
 
 ### Can anyone stop and start the clock?
 
@@ -62,7 +68,6 @@ There are a few reasons to [run the clock locally](Local-Installation):
 > NOTE: A drawback running the clock locally usually is that mobile devices have to use the local Wi-Fi
 which disable the user's internet access. 
 Most mobile phones cannot use local Wi-Fi and mobile internet at the same time
-
 
 ### We want to use other clocks!
 
