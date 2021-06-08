@@ -29,8 +29,8 @@ If you leave this blank, anyone can start and stop the clock.
 1. Change the other settings of choice.
 1. Klick **Apply**.
 
-Now your *settings* are automatically updated with your new *clock name* and *clock password*, 
-so it automatically becomes the selected clock for you.
+Now your personal *settings* are automatically updated with your new *clock name* and *clock password*, 
+so it automatically becomes the selected clock for you, which means that you will be the an administrator of the new clock.
 
 Once you have created a new a clock, its *name* is reserved. 
 If somebody else tries to register a clock with the same name to steal it, such registration is ignored.
