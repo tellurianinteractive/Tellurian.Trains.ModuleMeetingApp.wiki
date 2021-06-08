@@ -28,35 +28,38 @@ The client App will be downloaded and started automatically.
 
 
 > During client app loading, a special page is shown. 
-> If that page don't dissappear after max 30 seconds, your brower doesn't support Web Assembly.
+> If that page don't disappear after max 30 seconds, your browser doesn't support Web Assembly.
 
 ### Binary installation
 
-.NET Core can run om many platforms with or without having .NET installed on beforhand. 
+.NET Core can run om many platforms with or without having .NET installed on beforehand. 
 This creates too many different deployment options to produce and deploy.
 Instead, you can create binary distributions of choice.
 
 First, do the **source code installation** described above.
-Below are some samples how to build a release as a selfcontained execulable, that runs without having .NET installed on beforehand.
+Below are some samples how to build a release as a self-contained executable, that runs without having .NET installed on beforehand.
+
+In order to run the commands below, you need to have the .NET Core 5.0 SDK installed on your build machine. 
+The commands must be run with a command prompt opened in folder **App/Server** (and <u>not</u> *Clock.Server*). 
+The build output will be located in subfolder **bin/Release/net5.0/***{platform identifier}*.
 
 > Build for Apple OSX
 ```
-    dotnet publish -c Release -r osx-x64 -o C:\Deploy\osx -p:PublishSingleFile=true -p:PublishTrimmed=true 
+    dotnet publish -c Release -r osx-x64 -p:PublishTrimmed=true --self-contained true
 ```
 
 > Build for Windows 10
 ```
-    dotnet publish -c Release  -r win-x64 -o C:\Deploy\windows -p:PublishSingleFile=true -p:PublishTrimmed=true
+     dotnet publish -c Release  -r win-x64 -p:PublishTrimmed=true --self-contained true
 ```
 
-In order to run the commands above, you need to have the .NET Core 3.1 SDK installed on your build machine. 
-The builded app folder can just be copied to any other machine and run there without having .NET installed.
+The built app folder can just be copied to any other machine with same atchitecture and run there without having .NET installed.
 For more information, see https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish.
 
 ## Settings
 The default settings for the clock server is *appsettings.json* located in the **App/Server**-folder.
 Change the appropriate settings as needed, for example *StartTime*, *Duration* and *Speed*.
-You can also enable sound and TCP *Polling* and/or *Mulicast* support for *MR-Clock*.
+You can also enable sound and TCP *Polling* and/or *Multicast* support for *MR-Clock*.
 
 ```json
 {
