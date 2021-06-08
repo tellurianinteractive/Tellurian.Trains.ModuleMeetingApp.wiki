@@ -43,14 +43,16 @@ After that build a self-contained executable, that runs on other computers witho
 In order to run the commands below, you need to have the .NET Core 5.0 SDK installed on your build machine. 
 The commands must be run with a command prompt opened in folder **App/Server** (and <u>not</u> *Clock.Server*). 
 
-> Build for Windows 10
+> Build for Windows
 ```
      dotnet publish -c Release  -p:PublishProfile=WindowsExe 
 ```
 The build output for the example above will be located in subfolder **bin\Release\net5.0\win-x64\publish**.
 
 The built app folder can just be copied to any other machine with same architecture and run there without having .NET installed.
-For more information, see https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish.
+
+For more information, or if you want to build for macOS or Linux, 
+see https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish.
 
 ## Settings
 The default settings for the clock server is *appsettings.json* located in the **App/Server**-folder.
