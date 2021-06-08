@@ -50,7 +50,7 @@ The build output will be located in subfolder **bin/Release/net5.0/***{platform 
 
 > Build for Windows 10
 ```
-     dotnet publish -c Release  -r win-x64 -p:PublishTrimmed=true --self-contained true
+     dotnet publish -c Release  -r win10-x64 -p:PublishTrimmed=true --self-contained true
 ```
 
 The built app folder can just be copied to any other machine with same atchitecture and run there without having .NET installed.
