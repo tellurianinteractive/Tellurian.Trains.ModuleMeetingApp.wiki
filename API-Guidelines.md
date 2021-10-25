@@ -185,13 +185,18 @@ At any error, the API returns an *error message* with a detailed description of 
 
 
 ## Update clock settings
-    POST https://{server}/api/clocks/{clock}/Update?user={userOrStationName}&password={adminPassword}
+> Changed to PUT from version 3.0.0.
+    PUT https://{server}/api/clocks/{clock}/Update?user={userOrStationName}&password={adminPassword}
 - **User- or station name** is required. Should be url-encoded if it contains non-ASCII characterns (like **åäø**).
 - **AdminPassword** is required. Only a user with administrator password can update the clock settings. Returns *Unauthorised* if no or wrong password is provided.
 
 Payload in post is same as in **Get clock settings**.
 
 ## Creating a new clock
-Sending a request with *clock settings* using a non-existing *clock name* creates a new clock instance with that name.
-In this request you can set the *administrator-* and *user password*. You <u>must</u> remember the *administrator password*
+> Changed to PUT from version 3.0.0.
+    POST https://{server}/api/clocks/create?user=={userOrStationName}
+
+Payload in post is same as in **Get clock settings**.
+Creates a new clock instance with the name given in provided *settings*.
+In this request you can set the *administrator-* and *user password* in *settings*. You <u>must</u> remember the *administrator password*
 in order to change the clock settings later.
