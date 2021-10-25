@@ -194,9 +194,9 @@ At any error, the API returns an *error message* with a detailed description of 
 Payload in post is same as in **Get clock settings**.
 
 ## Creating a new clock
-> **NOTE**: Changed to PUT from version 3.0.0.
+> **NOTE**: New way to create new clock from version 3.0.0. Old way will return *Not Found*.
 
-    POST https://{server}/api/clocks/create?user=={userOrStationName}
+    POST https://{server}/api/clocks/create?user={userOrStationName}
 
 Payload in post is same as in **Get clock settings**.
 Creates a new clock instance with the name given in provided *settings*.
