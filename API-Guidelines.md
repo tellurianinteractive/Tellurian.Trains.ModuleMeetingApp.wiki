@@ -185,7 +185,8 @@ At any error, the API returns an *error message* with a detailed description of 
 
 
 ## Update clock settings
-> Changed to PUT from version 3.0.0.
+> **NOTE**: Changed to PUT from version 3.0.0.
+
     PUT https://{server}/api/clocks/{clock}/Update?user={userOrStationName}&password={adminPassword}
 - **User- or station name** is required. Should be url-encoded if it contains non-ASCII characterns (like **åäø**).
 - **AdminPassword** is required. Only a user with administrator password can update the clock settings. Returns *Unauthorised* if no or wrong password is provided.
@@ -193,7 +194,8 @@ At any error, the API returns an *error message* with a detailed description of 
 Payload in post is same as in **Get clock settings**.
 
 ## Creating a new clock
-> Changed to PUT from version 3.0.0.
+> **NOTE**: Changed to PUT from version 3.0.0.
+
     POST https://{server}/api/clocks/create?user=={userOrStationName}
 
 Payload in post is same as in **Get clock settings**.
