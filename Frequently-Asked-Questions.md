@@ -49,14 +49,18 @@ In order to start/stop the clock, a user must fill in the form **Settings**:
 - Uncheck the *display maximized time* check box.
 - Click **Save** and return to clock.
 
-### My clock has disappeared!
+### I want to use an analogue clock
+From version 3 you can now display the famous *Swiss Railway Clock* 
+by selecting display mode *Analogue* in the apps settings.
+The analogue clock also simulates the seconds ticking!
 
+### My clock has disappeared!
 The *cloud version* runs in a free hosting site and becomes
 inactive after some time.
 When someone starts the app after this happens,
 all clocks but the *Demo* clock is gone.
 Clocks also disappears after an update of the *cloud version*.
-As long as any *client* is active, the *cloud version*
+As long as any *client* is active, your *cloud clock*
 will also be active.
 
 ### We want to run the server locally
@@ -70,7 +74,6 @@ which disable the user's internet access.
 Most mobile phones cannot use local Wi-Fi and mobile internet at the same time
 
 ### We want to use other clocks!
-
 First, reconsider the need for other clocks. This clock:
 - runs on any device with a modern web browser.
 - has a number of features that are not supported on other clocks.
@@ -89,7 +92,6 @@ When resetting time when starting a new game, *fast pulsing*
 the clock to the start time must be considered.
 
 ### It's not working!
-
 The **Clock App** has been thoroughly tested and used at meetings without
 any problems.
 If you have trouble getting it to work, it is probably caused by some
