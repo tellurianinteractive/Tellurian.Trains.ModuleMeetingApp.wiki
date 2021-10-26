@@ -74,6 +74,7 @@ Most mobile phones cannot use local Wi-Fi and mobile internet at the same time
 First, reconsider the need for other clocks. This clock:
 - runs on any device with a modern web browser.
 - has a number of features that are not supported on other clocks.
+- has both digital and analogue clock display modes.
 - has support for the most common FREMO languages.
 
 If you still want to use other clocks there are a number of options:
