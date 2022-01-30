@@ -7,7 +7,7 @@ You need a computer that is connected to a local Wi-fi.
 ### Source code installation
 In order to run the clock from source code, do the following steps:
 
-1. Download and install [NET Core 5.0 SDK](https://dotnet.microsoft.com/download/dotnet-core). 
+1. Download and install [NET Core 6.0 SDK](https://dotnet.microsoft.com/download/dotnet-core). 
 Select the version appropriate for your operating system. 
 You can run .NET on many different operating systems, not only *Windows*, but for example *Raspberry Pi*.
 2. Clone or pull the [source code](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp.git) to a local folder on your computer.
