@@ -68,17 +68,6 @@ You can also enable sound and TCP *Polling* and/or *Multicast* support for *MR-C
       "PlayAnnouncements": false,
       "StartSoundFilePath": "Sounds\\Ringtone.wav",
       "StopSoundFilePath": "Sounds\\Ringtone.wav"
-    },
-    "Polling": {
-      "IsEnabled": false,
-      "PortNumber": 2500
-    },
-    "Multicast": {
-      "IsEnabled": false,
-      "IPAddress": "239.50.50.20",
-      "PortNumber": 2000,
-      "LocalPortNumber": 0,
-      "IntervalSeconds": 2
     }
   }
 }
