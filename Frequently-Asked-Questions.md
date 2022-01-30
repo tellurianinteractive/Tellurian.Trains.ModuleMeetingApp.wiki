@@ -66,7 +66,6 @@ will also be active.
 ### We want to run the server locally
 There are a few reasons to [run the clock locally](Local-Installation):
 * Bad mobile internet coverage in the hall. This requires a local server and a Wi-Fi-network.
-* Support for MR-Clock clients. When run locally, you can activate MR-Clock TCP-support.
 * Sound when starting and stopping clock. 
 
 > NOTE: A drawback running the clock locally usually is that mobile devices have to use the local Wi-Fi
@@ -83,8 +82,6 @@ First, reconsider the need for other clocks. This clock:
 If you still want to use other clocks there are a number of options:
 - Integrate the other clock by getting time/status from the open API. 
 For example, integrations has already been made with JMRI.
-- If you have *MR Clock* clients, run the *Clock Server App* locally. 
-It has built in support for *MR Clock* clients.
 
 Integrating *analogue clocks* is possible. 
 These clocks ticks by sending electrical pulses for each minute.
