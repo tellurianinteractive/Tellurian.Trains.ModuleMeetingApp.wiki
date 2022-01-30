@@ -7,8 +7,6 @@ First, reconsider the need for other clocks. The provided clock app:
 If you still want to use other clocks there are a number of options:
 - Integrate the other clock by getting time/status from the open API. 
 For example, integrations has already been made with JMRI.
-- If you have *MR Clock* clients, run the *Clock Server App* locally. 
-It has built in support for *MR Clock* clients.
 
 Integrating *analogue clocks* is possible. 
 These clocks ticks by sending electrical pulses for each minute or second.
