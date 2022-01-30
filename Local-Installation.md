@@ -31,28 +31,19 @@ The client App will be downloaded and started automatically.
 > If that page don't disappear after max 30 seconds, your browser doesn't support Web Assembly.
 
 ### Binary installation
-> NOTE! This is an advanced topic. You should have some experience with building and deploying NET 5.0 apps.
+> NOTE! This is an advanced topic. You should have some experience with building and deploying NET-apps.
 
-.NET Core can run om many platforms with or without having .NET installed on beforehand. 
+.NET can run om many platforms with or without having .NET installed on beforehand. 
 This creates too many different deployment options to produce and deploy for direct download.
 Instead, you can create binary distributions of choice.
 
 First, do the **source code installation** described above.
 After that build a self-contained executable, that runs on other computers without having .NET installed on beforehand.
 
-In order to run the commands below, you need to have the .NET Core 5.0 SDK installed on your build machine. 
+In order to create a runnable program, you need to have the .NET 6.0 SDK installed on your build machine. 
 The commands must be run with a command prompt opened in folder **App/Server** (and <u>not</u> *Clock.Server*). 
 
-> Build for Windows
-```
-     dotnet publish -c Release  -p:PublishProfile=WindowsExe 
-```
-The build output for the example above will be located in subfolder **bin\Release\net5.0\win-x64\publish**.
-
-The built app folder can just be copied to any other machine with same architecture and run there without having .NET installed.
-
-For more information, or if you want to build for macOS or Linux, 
-see https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish.
+Read more about [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) on how to create a runnable program on Windows, Mac or Linux.
 
 ## Settings
 The default settings for the clock server is *appsettings.json* located in the **App/Server**-folder.
