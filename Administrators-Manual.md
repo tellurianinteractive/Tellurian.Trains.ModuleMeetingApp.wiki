@@ -20,6 +20,7 @@ Note the following about the *Demo clock*:
 
 ## Setting up a new clock
 You can create a new clock for a specific meeting. 
+1. First, make sure that you have entered your preferred username in the **Setting** page and saved it.
 1. Go to the **Clock administration** page.
 1. Clock on *Create New*. You get a new clock with a random name and passwords.
 1. Change *clock name* to the meeting name or some other appropriate name.
