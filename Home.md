@@ -23,7 +23,6 @@ currently English (default), German, Dutch, French, Polish, Czech, Hungarian, It
 At a meeting, each user selects their language of choice.
 - **Integrate the clock in other applications** – 
 Open WEB API for all clock functions.
-- **Support older clocks** – 
 - **Make it easy to contribute** 
 – everything is open source and development tools are free.
 
