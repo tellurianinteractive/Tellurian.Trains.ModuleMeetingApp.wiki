@@ -19,14 +19,13 @@ It is possible to administer the clock from any device.
 The clock has some unique features to make administration and usage easier, 
 see the [*Administrator manual*](Administrators-Manual) for details.
 - **Support several languages** -
-currently English (default), German, Dutch, Polish, Czech, Italian, Danish, Swedish, Finnish and both Norwegian variants. 
+currently English (default), German, Dutch, French, Polish, Czech, Hungarian, Italian, Danish, Swedish, Finnish and both Norwegian variants. 
 At a meeting, each user selects their language of choice.
 - **Integrate the clock in other applications** – 
 Open WEB API for all clock functions.
 - **Support older clocks** – 
-When run locally, the server app supports MRClock clients.
-- **Make it easy to contribute** – 
-everything is open source and development tools are free.
+- **Make it easy to contribute** 
+– everything is open source and development tools are free.
 
 ## History
 The development of the fast clock app started 2018. 
