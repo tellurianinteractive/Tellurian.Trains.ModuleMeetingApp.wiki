@@ -51,7 +51,7 @@ In order to start/stop the clock, a user must fill in the form **Settings**:
 - Click **Save** and return to clock.
 
 ### I want to use an analogue clock
-From version 3 you can now display the famous *Swiss Railway Clock* 
+From version 3 you can now display a typical analogue *Railway Clock* 
 by selecting display mode *Analogue* in the apps settings.
 The analogue clock also simulates the seconds ticking!
 
