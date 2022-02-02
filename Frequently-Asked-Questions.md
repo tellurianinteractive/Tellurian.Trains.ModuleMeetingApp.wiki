@@ -1,6 +1,7 @@
 ### Is there only a Demo clock?
 
 No, you can create and name new clocks. Follow these steps:
+1. Ensure that you have registeret a *username* under **Settings** and saved it.
 1. Start the [**App**](https://telluriantrainsclocksappserver.azurewebsites.net/).
 2. Select **Clock administration** in the menu.
 3. Click **Create New** and you get suggestions for the new clock name and passwords.
