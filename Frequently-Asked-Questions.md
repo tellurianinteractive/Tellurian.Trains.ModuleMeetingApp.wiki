@@ -8,6 +8,12 @@ No, you can create and name new clocks. Follow these steps:
 6. Change the settings that you want.
 7. Click **Save**. Now you are an administrator of your own clock!
 
+### I get 'wrong client version, please update'
+Browsers sometimes cache pages. In this case you must make a *hard reload*.
+In most browsers, hold down SHIFT-key and reload the page.
+If you have installed the app as an icon on your homescreen, you first need to uninstall it.
+Then you do a *hard reload* and may install the new version on your homescreen.
+
 ### Can users interfere with each other?
 The short answer is NO.
 Each user runs the app locally in their browser. 
