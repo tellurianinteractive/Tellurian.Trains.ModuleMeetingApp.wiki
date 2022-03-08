@@ -9,7 +9,7 @@ No, you can create and name new clocks. Follow these steps:
 7. Click **Save**. Now you are an administrator of your own clock!
 
 ### I get 'wrong client version, please update'
-Browsers sometimes cache pages. In this case you must make a *hard reload*.
+Browsers sometimes cache pages. In this case you must make a *hard reload* to get the latest version.
 In most browsers, hold down SHIFT-key and reload the page.
 If you have installed the app as an icon on your homescreen, you first need to uninstall it.
 Then you do a *hard reload* and may install the new version on your homescreen.
