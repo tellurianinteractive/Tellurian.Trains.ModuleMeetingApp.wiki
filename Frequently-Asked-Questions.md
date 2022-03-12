@@ -37,6 +37,7 @@ Also, only the *clock administrator* can restart the clock after a *pause*.
 
 ### Can I restart the clock in the middle of a session?
 Yes. This may happen if you have to re-create your clock during a session.
+First, fill in all clock settings including the original start time.
 Next to the *Game start time* you find the field *Continue game from this time*. 
 Enter the desired time and click **Apply**. Now the clock will start at this time.
 
