@@ -35,6 +35,14 @@ Regardless of if the *user password* is set or not,
 only the *clock administrator* can initially start the clock.
 Also, only the *clock administrator* can restart the clock after a *pause*.
 
+### Can I restart the clock in the middle of a session?
+Yes. This may happen if you have to re-create your clock during a session.
+Next to the *Game start time* you find the field *Continue game from this time*. 
+Enter the desired time and click **Apply**. Now the clock will start at this time.
+
+> NOTE: Do not modify the *Game start time*, this should be the game's original start time.
+
+
 ### What if we want to use several clocks at the same time?
 
 Any person can create a new clock with a unique name,
