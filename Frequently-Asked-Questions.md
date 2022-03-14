@@ -21,7 +21,6 @@ A user will see the app in their preferred language as defined by their browser 
 All user settings are stored locally on the user's device.
 
 ### Can anyone stop and start the clock?
-
 Its up to the *clock administrator* to decide. 
 Without setting a *user password*, anyone can stop and start the clock.
 
@@ -41,8 +40,10 @@ First, fill in all clock settings including the original start time.
 Next to the *Game start time* you find the field *Continue game from this time*. 
 Enter the desired time and click **Apply**. Now the clock will start at this time.
 
-### What if we want to use several clocks at the same time?
+### Can I change the clock speed when the clock is running?
+Yes, just change it and then confirm by clicking **Apply**.
 
+### What if we want to use several clocks at the same time?
 Any person can create a new clock with a unique name,
 and become *administrator* of that clock.
 Each such clock runs completely independent from each other.
