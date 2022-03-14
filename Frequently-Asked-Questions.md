@@ -41,9 +41,6 @@ First, fill in all clock settings including the original start time.
 Next to the *Game start time* you find the field *Continue game from this time*. 
 Enter the desired time and click **Apply**. Now the clock will start at this time.
 
-> NOTE: Do not modify the *Game start time*, this should be the game's original start time.
-
-
 ### What if we want to use several clocks at the same time?
 
 Any person can create a new clock with a unique name,
@@ -68,7 +65,6 @@ In order to start/stop the clock, a user must fill in the form **Settings**:
 ### I want to use an analogue clock
 From version 3 you can now display a typical analogue *Railway Clock* 
 by selecting display mode *Analogue* in the apps settings.
-The analogue clock also simulates the seconds ticking!
 
 ### My clock has disappeared!
 The *cloud version* runs in a free hosting site and becomes
