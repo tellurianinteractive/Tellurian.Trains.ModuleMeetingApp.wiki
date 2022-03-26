@@ -13,7 +13,7 @@ In order to run the clock from source code, do the following steps:
 Select the version appropriate for your operating system. 
 You can run .NET on many different operating systems, not only *Windows*, but also *MacOS* or *Linux*.
 2. Clone or pull the [source code](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp.git) to a local folder on your computer.
-3. Go to the folder **App/Server** (and <u>not</u> *Clock.Server*), open a command prompt there and execute the following command:
+3. Go to the folder **Server**, open a command prompt there and execute the following command:
 
 ```
     dotnet run --urls http://0.0.0.0:5000
