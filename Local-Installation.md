@@ -42,7 +42,7 @@ After that build a self-contained executable, that runs on other computers witho
 In order to create a runnable program, you need to have the .NET 6.0 SDK installed on your build machine. 
 The commands must be run with a command prompt opened in folder **App/Server** (and <u>not</u> *Clock.Server*). 
 
-Read more about [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) on how to create a runnable program on Windows, Mac or Linux.
+Read more about [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) on how to create a runnable program on *Windows*, *Mac* or *Linux*.
 If you want to run on *Raspberry Pi*, read [this article](https://docs.microsoft.com/en-us/dotnet/iot/deployment) first.
 
 ## Settings
