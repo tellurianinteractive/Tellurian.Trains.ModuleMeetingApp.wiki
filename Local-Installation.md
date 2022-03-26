@@ -36,12 +36,14 @@ The client App will be downloaded and started automatically.
 This creates too many different deployment options to produce and deploy for direct download.
 Instead, you can create binary distributions of choice.
 
-First, do the **source code installation** described above.
-After that build a self-contained executable, that runs on other computers without having .NET installed on beforehand.
+First, check out the **source code** from GitHub.
+After that publish a self-contained executable, that runs on other computers without having .NET installed on beforehand.
 
-In order to create a runnable program, you need to have the .NET 6.0 SDK installed on your build machine. 
-The commands must be run with a command prompt opened in folder **App/Server** (and <u>not</u> *Clock.Server*). 
-
+In order to create a runnable program, you need to have the .NET 6.0 SDK installed on your build machine
+and install required workloads. The command must be run with a command prompt opened in **Server** folder. 
+```
+    dotnet workload restore
+```
 Read more about [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) on how to create a runnable program on *Windows*, *Mac* or *Linux*.
 If you want to run on *Raspberry Pi*, read [this article](https://docs.microsoft.com/en-us/dotnet/iot/deployment) first.
 
