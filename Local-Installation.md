@@ -48,7 +48,6 @@ If you want to run on *Raspberry Pi*, read [this article](https://docs.microsoft
 ## Settings
 The default settings for the clock server is *appsettings.json* located in the **App/Server**-folder.
 Change the appropriate settings as needed, for example *StartTime*, *Duration* and *Speed*.
-You can also enable sound and TCP *Polling* and/or *Multicast* support for *MR-Clock*.
 
 ```json
 {
