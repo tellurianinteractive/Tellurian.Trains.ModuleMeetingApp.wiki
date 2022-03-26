@@ -5,6 +5,8 @@ Currently, only source code distribution is supported.
 You need a computer that is connected to a local Wi-fi.
 
 ### Source code installation
+> NOTE: Source code installation is only for use on a development computer. In all other cases you should use **Binary Installation**, described below.
+
 In order to run the clock from source code, do the following steps:
 
 1. Download and install [NET Core 6.0 SDK](https://dotnet.microsoft.com/download/dotnet-core). 
@@ -41,6 +43,7 @@ In order to create a runnable program, you need to have the .NET 6.0 SDK install
 The commands must be run with a command prompt opened in folder **App/Server** (and <u>not</u> *Clock.Server*). 
 
 Read more about [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) on how to create a runnable program on Windows, Mac or Linux.
+If you want to run on *Raspberry Pi*, read [this article](https://docs.microsoft.com/en-us/dotnet/iot/deployment) first.
 
 ## Settings
 The default settings for the clock server is *appsettings.json* located in the **App/Server**-folder.
