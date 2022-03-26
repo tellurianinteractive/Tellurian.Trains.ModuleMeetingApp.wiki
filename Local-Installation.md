@@ -16,7 +16,7 @@ You can run .NET on many different operating systems, not only *Windows*, but al
 3. Go to the folder **Server**, open a command prompt there and execute the following command:
 
 ```
-    dotnet run --urls http://0.0.0.0:5000
+    dotnet run --urls "http://0.0.0.0:5000;https://0.0.0.0:5001"
 ```
 > The app will be compiled and then started. It can take a while. Ignore any warnings that show up in the command window when starting.
 > 
