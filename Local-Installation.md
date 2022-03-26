@@ -46,7 +46,7 @@ Read more about [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/to
 If you want to run on *Raspberry Pi*, read [this article](https://docs.microsoft.com/en-us/dotnet/iot/deployment) first.
 
 ## Settings
-The default settings for the clock server is *appsettings.json* located in the **App/Server**-folder.
+The default settings for the clock server is *appsettings.json* located in the **Server**-folder.
 Change the appropriate settings as needed, for example *StartTime*, *Duration* and *Speed*.
 
 ```json
