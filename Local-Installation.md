@@ -19,6 +19,7 @@ Go to the folder **Server**, open a command prompt there and execute the followi
     dotnet workload restore
 ```
 Read more about [required tooling](https://docs.microsoft.com/en-us/aspnet/core/blazor/tooling) for building .NET Blazor Web Assembly application
+
 4. To build and run the server app, go to the folder **Server**, open a command prompt there and execute the following command:
 
 ```
