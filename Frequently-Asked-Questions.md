@@ -67,6 +67,9 @@ In order to start/stop the clock, a user must fill in the form **Settings**:
 From version 3 you can now display a typical analogue *Railway Clock* 
 by selecting display mode *Analogue* in the apps settings.
 
+There is also an [ongoing experiment](https://github.com/fjallemark/ClockPulseService) with software to control real analogue pulse drivern clocks,
+based on [these discussions](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/discussions/44). 
+
 ### My clock has disappeared!
 The *cloud version* runs in a free hosting site and becomes
 inactive after some time.
@@ -93,13 +96,16 @@ First, reconsider the need for other clocks. This clock:
 - has support for the most common FREMO languages.
 
 If you still want to use other clocks there are a number of options:
-- Integrate the other clock by getting time/status from the open API. 
+- Integrate the other clock by getting time/status from the [open API](https://fastclock.azurewebsites.net/openapi/index.html).
 For example, integrations has already been made with JMRI.
+Read the [open API guidelines](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/API-Guidelines) to learn how.
 
 Integrating *analogue clocks* is possible. 
 These clocks ticks by sending electrical pulses for each minute.
 When resetting time when starting a new game, *fast pulsing*
 the clock to the start time must be considered.
+There is also an [ongoing experiment](https://github.com/fjallemark/ClockPulseService) with software to control real analogue pulse drivern clocks,
+based on [these discussions](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/discussions/44). 
 
 ### It's not working!
 The **Clock App** has been thoroughly tested and used at meetings without
