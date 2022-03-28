@@ -80,10 +80,12 @@ As long as any *client* is active, your *cloud clock*
 will also be active.
 
 ### We want to run the server locally
-There are a few reasons to [run the clock locally](Local-Installation):
-* Bad mobile internet coverage in the hall. This requires a local server and a Wi-Fi-network.
+There are a few reasons to run the **Clock Server App** locally:
+* Bad mobile internet coverage in the hall.
 * Sound when starting and stopping clock. 
 * Not want to force users to consume their surf pot.
+
+Read more about [how to run the **Clock Server App** locally](Local-Installation).
 
 > NOTE: A drawback running the clock locally usually is that mobile devices have to use the local Wi-Fi
 which disable the user's internet access. 
