@@ -26,7 +26,7 @@ You start the application with the following command:
 ````
 ./Tellurian.Trains.MeetingApp.Server --urls http://0.0.0.0:5000
 ````
-You can change the port number 5000 to something else if you want, for example if the port number is alreade in use.
+You can change the port number 5000 to something else if you want, for example if the port number is already in use.
 
 #### Ready made installations for other platforms?
 If you want a deployment of the **Clock App Server** for another platform, please open an [issue](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/issues) and describe your platform with *operating system* and if it is *32 or 64 bit version*. Today .NET runs on almost every platform.
