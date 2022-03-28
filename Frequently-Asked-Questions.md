@@ -83,6 +83,7 @@ will also be active.
 There are a few reasons to [run the clock locally](Local-Installation):
 * Bad mobile internet coverage in the hall. This requires a local server and a Wi-Fi-network.
 * Sound when starting and stopping clock. 
+* Not want to force users to consume their surf pot.
 
 > NOTE: A drawback running the clock locally usually is that mobile devices have to use the local Wi-Fi
 which disable the user's internet access. 
