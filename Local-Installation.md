@@ -28,6 +28,12 @@ You start the application with the following command:
 ````
 You can change the port number 5000 to something else if you want, for example if the port number is already in use.
 
+You can also add the listening url in the *appsettings.json*. Add the following line after the first opening brace and don't forget the trailing comma:
+````
+"Urls": "http://0.0.0.0:5000",
+````
+Now you can start the app without the **--urls** parameter.
+
 #### Ready made installations for other platforms?
 If you want a deployment of the **Clock App Server** for another platform, please open an [issue](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/issues) and describe your platform with *operating system* and if it is *32 or 64 bit version*. Today .NET runs on almost every platform.
 
