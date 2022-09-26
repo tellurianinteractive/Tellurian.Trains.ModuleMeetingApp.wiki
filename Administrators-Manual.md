@@ -7,7 +7,7 @@ The clock application consists of two parts:
 - The **client** which is the user interface that runs in your browser. The client is a so-called *progressive web app* and can be installed so it creates an icon on your desktop on your mobile phone, tablet or computer. 
 
 You can run the clock server in two ways:
-- The *Cloud version* of the clock application is found [here](https://telluriantrainsclocksappserver.azurewebsites.net/). This is the preferred way because it always up to date and requires no local installation and updates.
+- The *Cloud version* of the clock application is found [here](https://fastclock.azurewebsites.net/). This is the preferred way because it always up to date and requires no local installation and updates.
 - How to run the clock server locally is described in [Installation](Local-Installation). This is an option if Internet-connectivity is bad or non-existing at the meeting. Users then access the clock over local Wi-Fi. You will need a computer and a router with wireless access.
 ## Demo clock
 The application has a *Demo clock* for demonstration and testing purposes.
@@ -54,7 +54,7 @@ The app support most languages used at module meetings, so each user can see and
 Other users can access your newly created clock in these steps:
 1. Open a web browser window.
 1. Enter the URL for the *clock application*. 
-It could be the [*cloud version*](https://telluriantrainsclocksappserver.azurewebsites.net/) or a local version. 
+It could be the [*cloud version*](https://fastclock.azurewebsites.net/) or a local version. 
 To access the clock locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/blob/master/INSTALLATION.md).
 1. Go to the **Settings** page and select the appropriate clock name in the dropdown list.
 1. Optionally enter your name or your stations name. It must be unique, no users with same name and different IP-adresses are permitted.
