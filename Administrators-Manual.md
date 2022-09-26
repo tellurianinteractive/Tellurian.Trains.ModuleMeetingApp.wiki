@@ -55,7 +55,7 @@ Other users can access your newly created clock in these steps:
 1. Open a web browser window.
 1. Enter the URL for the *clock application*. 
 It could be the [*cloud version*](https://fastclock.azurewebsites.net/) or a local version. 
-To access the clock locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/blob/master/INSTALLATION.md).
+To access the clock locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/Local-Installation).
 1. Go to the **Settings** page and select the appropriate clock name in the dropdown list.
 1. Optionally enter your name or your stations name. It must be unique, no users with same name and different IP-adresses are permitted.
 1. Optionally enter a *password*. 
