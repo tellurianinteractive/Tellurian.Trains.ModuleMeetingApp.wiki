@@ -33,8 +33,8 @@ The *Clock Client App* is an example of doing this.
 The placeholders are the data you replace with your data. 
 
 * The {*server*} placeholder in the url:s represents a name or ip-address with an optional port number,
-for examle *192.168.0.182:5001* or *telluriantrainsclocksappserver.azurewebsites.net*
-* The {*clock*} placeholder in the url:s is the name of the clock instance. 
+for example *192.168.0.182:5001* or *fastclock.azurewebsites.net*
+* The {*clock*} placeholder in the url's is the name of the clock instance. 
 If you request a non-existing clock you get *Not Found*. 
 * The {*userPassword*} placeholder you replace with the *user- or administrator password*.
 * The {*adminPassword*} placeholder you replace with the *administrator password*.
@@ -54,7 +54,7 @@ You can also retrieve a documentation page of the API by opening the following l
 
     https://{server}/openapi
 
-Go to the [cloud version API documentation page](https://telluriantrainsclocksappserver.azurewebsites.net/openapi).
+Go to the [cloud version API documentation page](https://fastclock.azurewebsites.net/openapi).
 ## Error handling
 > New from version 2.6.0
 
