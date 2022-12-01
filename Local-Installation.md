@@ -5,7 +5,7 @@ and it is also an option if you cannot (or don't want to) access the Internet.
 To run the **Clock App Server** locally, you need a computer that is connected to a local Wi-Fi. 
 Other users of the clock then connect to this Wi-Fi.
 
-## Ready made installations
+# Ready-made installations
 From April 2022 there are readymade deployment bundles of the **Clock Server App** for the most common platforms.
 These does <u>not</u> require .NET to be installed beforehand, just download and run.
 
@@ -34,12 +34,17 @@ You can also add the listening url in the *appsettings.json*. Add the following 
 ````
 Now you can start the app without the **--urls** parameter.
 
-#### Ready made installations for other platforms?
+## Client access
+Users should open a browser window and enter http://*your computer's IP address*:*port number*. 
+Example: the computer running the server application has IP 192.168.1.2 and you have configured access through port 5000, 
+then clients should enter *http://192.168.1.2:5000* to get the client application. 
+
+## Ready-made installations for other platforms?
 If you want a deployment of the **Clock App Server** for another platform, please open an [issue](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/issues) and describe your platform with *operating system* and if it is *32 or 64 bit version*. Today .NET runs on almost every platform.
 
-## Advanced alternatives
+# Advanced alternatives
 
-#### Source code installation
+## Source code installation
 > NOTE: Source code installation is only for use on a development computer.
 
 In order to run the clock from source code, do the following steps:
@@ -71,7 +76,7 @@ The client App will be downloaded and started automatically.
 > During client app loading, a special page is shown. 
 > If that page don't disappear after max 30 seconds, your browser doesn't support Web Assembly.
 
-#### Create your own binary installation
+## Create your own binary installation
 > NOTE! This is an advanced topic. You should have some experience with building and publishing NET-apps.
 
 .NET can run om many platforms with or without having .NET installed on beforehand. 
@@ -89,7 +94,7 @@ Read more in the article [.NET application publishing overview](https://docs.mic
 the command [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) 
 on how to create a runnable program on *Windows*, *Mac* or *Linux*. If you want to run on *Raspberry Pi*, read [this article](https://docs.microsoft.com/en-us/dotnet/iot/deployment) first.
 
-## Settings
+# Settings
 Regardless of how you deploy the **Clock Server App**, the settings are the same. 
 You only need to change the settings if you want other defaults at startup or if you want to activate sounds for stopping and starting the clock.
 You can change all clock settings for your specific clock in the *Clock Administration* page in the client app. 
