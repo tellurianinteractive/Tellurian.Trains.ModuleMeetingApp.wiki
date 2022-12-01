@@ -11,7 +11,7 @@ Users should easy see the state of the clock; time, stopped, running game or rea
 
 ## Goals
 - **Make it easier to work with clocks at meetings** – 
-Easiest way is to use the [*cloud version*](http://telluriantrainsclocksappserver.azurewebsites.net/) that is always available at no cost.
+Easiest way is to use the [*cloud version*](http://fastclock.azurewebsites.net/) that is always available at no cost.
 - **Make the clock client app accessible to all users** – 
 Runs in any device with a modern web browser and is installable on the start screen.
 It is possible to administer the clock from any device.
