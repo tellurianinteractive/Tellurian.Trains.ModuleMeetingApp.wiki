@@ -39,6 +39,10 @@ If somebody else tries to register a clock with the same name to steal it, such 
 > NOTE: Clocks may disappear after some time of inactivity. Then you have to re-create the clock again.
 
 ## Display modes
+If you display the clock on a large screen in the hall, it is possible to maximize the size of the displayed time.
+You do this in *Settings* by checking the *Display maximised* checkbox and save.
+This removes the *More info* button and the space reserved for showing clock properties.
+
 From version 3, the clock can be displayed with digits (digital mode) or as a Swiss Railway Clock (analoge mode).
 If you want to display the clock on a screen/projector, click the option to *maximize time display*, which improves readability.
 This also disables to start and stop that clock.
