@@ -67,7 +67,7 @@ In order to start/stop the clock, a user must fill in the form **Settings**:
 From version 3 you can now display a typical analogue *Railway Clock* 
 by selecting display mode *Analogue* in the apps settings.
 
-There is also an [ongoing experiment](https://github.com/fjallemark/ClockPulseService) with software to control real analogue pulse drivern clocks,
+There is also a [tested solution](https://github.com/fjallemark/ClockPulseService) with software to control real analogue pulse drivern clocks,
 based on [these discussions](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/discussions/44). 
 
 ### My clock has disappeared!
