@@ -9,7 +9,7 @@ Other users of the clock then connect to this Wi-Fi.
 From April 2022 there are readymade deployment bundles of the **Clock Server App** for the most common platforms.
 These does <u>not</u> require .NET to be installed beforehand, just download and run.
 
-You can download them from [the deployment folder](https://onedrive.live.com/?id=DF287081A732D0D8%21300720&cid=DF287081A732D0D8). 
+You can download them from [the deployment folder](https://1drv.ms/f/s!AtjQMqeBcCjfk55rPtYyknYngtUQFA?e=ytvK0t). 
 Select the appropriate folder for the *operating system* you will run by clicking on the circle upper right of the folder icon, 
 and then click the *download* icon in the menu bar. 
 The folder will be downloaded as a ZIP-file.
