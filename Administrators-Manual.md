@@ -4,13 +4,10 @@ The manual is valid for both cloud- and local version.
 ## Options to run the clock
 The clock application consists of two parts:
 - The **server** that runs in the cloud and is always available, or can be run locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/Local-Installation).
-- The **client** which is the user interface that runs in your browser. The client is a so-called *progressive web app* and can be installed so it creates an icon on your desktop on your mobile phone, tablet or computer. 
+- The **client** which is the user interface that runs in your browser. 
 
-You can run the clock server in two ways:
-- The *Cloud version* of the clock application is found [here](https://fastclock.azurewebsites.net/). This is the preferred way because it always up to date and requires no local installation and updates.
-- How to run the clock server locally is described in [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/Local-Installation). This is an option if Internet-connectivity is bad or non-existing at the meeting. Users then access the clock over local Wi-Fi. You will need a computer and a router with wireless access.
 ## Demo clock
-The application has a *Demo clock* for demonstration and testing purposes.
+The cloud application has a *Demo clock* for demonstration and testing purposes.
 
 Note the following about the *Demo clock*:
 - You cannot change the *administrator password*.
@@ -44,8 +41,7 @@ You do this in *Settings* by checking the *Display maximised* checkbox and save.
 This removes the *More info* button and the space reserved for showing clock properties.
 
 From version 3, the clock can be displayed with digits (digital mode) or as a Swiss Railway Clock (analoge mode).
-If you want to display the clock on a screen/projector, click the option to *maximize time display*, which improves readability.
-This also disables to start and stop that clock.
+
 > NOTE that this is a local setting affecting only the clock in the current web browser that you run.
 Other users using the same clock name will not be affected. Running the clock in another web browser will not be affected. 
 
@@ -78,10 +74,10 @@ If you also give them the *user password*, the other app will also be able to st
 
 ## Stopping and starting clock during game
 Sometimes something happens that request the clock to be stopped. 
-All users that register their (or their stations) name and optionally the *user password* (if required by the administrator) can stop the clock if they select a reason for it.
+All users that register their (or their stations) name and the *user password* (decided by the administrator) can stop the clock if they select a reason for it.
 The clock will display who stopped the clock and why. Reason shows in the chosen language.
 
-When the problem is fixed, only the user that requested the stop or the administrator can resume game time.
+When the problem is fixed, only the user that requested the stop or the administrator can resume clock ticking.
 
 ## Managing pauses
 The clock can be configured to automatically stop at a specific real time displaying a reason for stopping. 
