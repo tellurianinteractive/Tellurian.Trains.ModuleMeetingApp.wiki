@@ -22,7 +22,7 @@ You can create a new clock for a specific meeting.
 1. Clock on *Create New*. You get a new clock with a random name and passwords.
 1. Change *clock name* to the meeting name or some other appropriate name.
 1. Its also recommended that you change the clocks *administrator password*.
-1. You can optionally set a *user password* for starting and stopping clock.
+1. You should set a *user password* for starting and stopping clock. A blank password lets anybody stop the clock.
 If you leave this blank, anyone can start and stop the clock.
 1. Change the other settings of choice.
 1. Klick **Save**. The clock will now be activated on the server.
