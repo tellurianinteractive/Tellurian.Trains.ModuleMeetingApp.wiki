@@ -45,7 +45,8 @@ The default settings for the clock server is *appsettings.json* located in the *
 
 
 ```json
-// When running locally you must uncomment the "Urls" and "DisableHttps" settings.
+{
+  // When running locally you must uncomment the "Urls" and "DisableHttps" settings.
   // You can change port number from 5000 to other if you want. 
   //"Urls": "http://0.0.0.0:5000",
   //"DisableHttps":  true, 
@@ -81,6 +82,5 @@ The default settings for the clock server is *appsettings.json* located in the *
     }
   }
 }
-
 
 ```
