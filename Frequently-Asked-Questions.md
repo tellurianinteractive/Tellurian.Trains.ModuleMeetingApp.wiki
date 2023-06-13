@@ -89,7 +89,7 @@ Read more about [how to run the **Clock Server App** locally](Local-Installation
 
 > NOTE: A drawback running the clock locally usually is that mobile devices have to use the local Wi-Fi
 which disable the user's internet access. 
-Most mobile phones cannot use local Wi-Fi and mobile internet at the same time
+Most mobile phones cannot use local Wi-Fi and mobile internet at the same time.
 
 ### We want to use other clocks!
 First, reconsider the need for other clocks. This clock:
