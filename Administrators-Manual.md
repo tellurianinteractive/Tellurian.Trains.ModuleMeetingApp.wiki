@@ -50,11 +50,10 @@ The default language of the user interface is determined by the browsers *reques
 Each user can override this by selecting another language in the start page.
 
 ## Let other users access the clock
-Other users can access your newly created clock in these steps:
-1. Open a web browser window.
-1. Enter the URL for the *clock application*. 
-It could be the [*cloud version*](https://fastclock.azurewebsites.net/) or a local version. 
-To access the clock locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/Local-Installation).
+Before the clock is started, the clock-page also displays a QR-code containing a link to the application.
+The link works both for cloud- and local server.
+
+After the application has loaded in the user's browser, follow these steps:
 1. Go to the **Settings** page and select the appropriate clock name in the dropdown list.
 1. Optionally enter your name or your stations name. It must be unique, no users with same name and different IP-adresses are permitted.
 1. Optionally enter a *password*. 
@@ -75,7 +74,7 @@ If you also give them the *user password*, the other app will also be able to st
 ## Stopping and starting clock during game
 Sometimes something happens that request the clock to be stopped. 
 All users that register their (or their stations) name and the *user password* (decided by the administrator) can stop the clock if they select a reason for it.
-The clock will display who stopped the clock and why. Reason shows in the chosen language.
+The clock will display who stopped the clock and why.
 
 When the problem is fixed, only the user that requested the stop or the administrator can resume clock ticking.
 
