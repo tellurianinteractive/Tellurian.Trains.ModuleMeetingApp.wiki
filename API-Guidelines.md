@@ -29,6 +29,10 @@ The clock's *administrator password* must be set when a new clock instance is cr
 The API is English-only. Clients has the responsibility to translate to other languages. 
 The *Clock Client App* is an example of doing this.
 
+## Online API documentation and try-it-out
+The (OPENAPI)[https://fastclock.azurewebsites.net/openapi/index.html] specification is the most updated documentation.
+You can also try the API using this page. If the page is not displayed, do a *hard request* by holding the SHIFT-key when refreshing the page.
+
 ## Placeholders
 The placeholders are the data you replace with your data. 
 
