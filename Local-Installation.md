@@ -28,13 +28,11 @@ You start the application with the following command:
 ./Tellurian.Trains.MeetingApp.Server
 ````
 ## Client access
+The easiest way to let others access the clock app is to scan the QR-code that is displayed when the clock is not started and not displaying another message.
 
 The administrator should open a browser window and enter http://*your computer's IP address*:*port number*. 
 > Example: the computer running the server application has IP 192.168.1.2 and you have configured access through port 5000, 
-then clients should enter *http[]()://192.168.1.2:5000* to get the client application. 
-
-The clock-page displays a QR-code when the clock is not started and not displaying another message.
-Other users can scan this code to load the clock app.
+then enter *http[]()://192.168.1.2:5000* to get the client application. 
 
 ## Ready-made installations for other platforms?
 If you want a deployment of the **Clock App Server** for another platform, please open an [issue](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/issues) and describe your platform with *operating system* and if it is *32 or 64 bit version*. Today .NET runs on almost every platform.
