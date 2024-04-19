@@ -1,6 +1,5 @@
 The **Fast Clock Server** can also be run locally on [these operating systems](https://github.com/dotnet/core/blob/main/release-notes/8.0/supported-os.md), including Raspberry Pi.
 Running locally is an option if you cannot (or don't want to) access the Internet.
-It also enables sound signals when the clock is started and stopped. 
 
 To run the **Clock App Server** locally, you need a computer that is connected to a local Wi-Fi. 
 Other users of the clock then connect to this Wi-Fi.
