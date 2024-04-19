@@ -89,7 +89,6 @@ will also be active.
 There are a few reasons to run the **Clock Server App** locally:
 * Bad mobile internet coverage in the hall.
 * Firewall that prevents the use of the cloud clock.
-* Sound when starting and stopping clock. 
 * Not want to force users to consume their surf pot.
 
 Read more about [how to run the **Clock Server App** locally](Local-Installation).
