@@ -75,12 +75,7 @@ The default settings for the clock server is *appsettings.json* located in the *
     "StartTime": "06:00",
     "Duration": "15:00",
     "Speed": 5.5,
-    "TimeZoneId": "Central Europe Standard Time",
-    "Sounds": {
-      "PlayAnnouncements": false,
-      "StartSoundFilePath": "Sounds\\Ringtone.wav",
-      "StopSoundFilePath": "Sounds\\Ringtone.wav"
-    }
+    "TimeZoneId": "Central Europe Standard Time"
   }
 }
 
