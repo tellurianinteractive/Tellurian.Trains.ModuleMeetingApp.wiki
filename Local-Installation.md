@@ -16,7 +16,7 @@ The folder will be downloaded as a ZIP-file.
 Unzip the folder on the computer where you will run the **Fast Clock Server**,
 and then open a command prompt in the folder.
 
-You need to uncomment some lines in the *appsettings.json* file, instructions are in the file.
+You need to uncomment some lines in the *appsettings.json* file, instructions are in the file. See also example below.
 
 On Linux-based operating systems (also macOS and Raspberry Pi) you need to grant execute access:
 
