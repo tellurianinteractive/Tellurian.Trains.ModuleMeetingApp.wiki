@@ -112,7 +112,7 @@ Read the [open API guidelines](https://github.com/tellurianinteractive/Tellurian
 ### Integrating Analogue Clocks 
 These clocks ticks by sending electrical pulses for each minute.
 When resetting time when starting a new game, *fast pulsing*
-the clock to the start time must be considered.
+the clock to the session start time.
 There is a ready made and tested solution for this purpose called [Clock Pulse Service](https://github.com/fjallemark/ClockPulseService) with software to control analogue pulse driven clocks, 
 for example the FREMO RUT clocks.
 
