@@ -109,7 +109,7 @@ If you still want to use other clocks there are a number of options:
 For example, integrations has already been made with JMRI.
 Read the [open API guidelines](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/API-Guidelines) to learn how.
 
-Integrating *analogue clocks* is possible. 
+### Integrating Analogue Clocks 
 These clocks ticks by sending electrical pulses for each minute.
 When resetting time when starting a new game, *fast pulsing*
 the clock to the start time must be considered.
