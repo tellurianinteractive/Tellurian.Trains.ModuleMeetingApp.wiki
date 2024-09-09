@@ -113,7 +113,7 @@ Integrating *analogue clocks* is possible.
 These clocks ticks by sending electrical pulses for each minute.
 When resetting time when starting a new game, *fast pulsing*
 the clock to the start time must be considered.
-There is also a ready made and tested solution called [Clock Pulse Service](https://github.com/fjallemark/ClockPulseService) with software to control analogue pulse driven clocks, 
+There is a ready made and tested solution for this purpose called [Clock Pulse Service](https://github.com/fjallemark/ClockPulseService) with software to control analogue pulse driven clocks, 
 for example the FREMO RUT clocks.
 
 ### It's not working!
