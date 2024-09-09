@@ -113,8 +113,8 @@ Integrating *analogue clocks* is possible.
 These clocks ticks by sending electrical pulses for each minute.
 When resetting time when starting a new game, *fast pulsing*
 the clock to the start time must be considered.
-There is also an [ongoing experiment](https://github.com/fjallemark/ClockPulseService) with software to control real analogue pulse driven clocks,
-based on [these discussions](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/discussions/44). 
+There is also a ready made and tested solution called [Clock Pulse Service](https://github.com/fjallemark/ClockPulseService) with software to control analogue pulse driven clocks, 
+for example the FREMO RUT clocks.
 
 ### It's not working!
 The **Clock App** has been thoroughly tested and used at meetings without
