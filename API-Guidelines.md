@@ -8,12 +8,12 @@ If you still want to use other clocks there are a number of options:
 - Integrate the other clock by getting time/status from the open API. 
 For example, integrations has already been made with JMRI.
 
+### Integrating Analogue Clocks
 Integrating *analogue clocks* is possible. 
 These clocks ticks by sending electrical pulses for each minute or second.
-You have to create a device that polls the API *Clock Status* each second and check if the clock is running.
-In order know how much to advance the clock, i.e. how many pulses to generate, you need to compare the time difference between current last poll and last poll.
-When resetting time when starting a new game, *fast pulsing*
-the clock to the start time must be considered.
+There is a ready made application that does just this. 
+It is the [Clock Pulse Service](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
+This app must run locally, but can be configured to fetch time from either a cloud clock server or a locally running clock server.
 
 ## Usage
 You fetch the time by repeatedly calling the API with clock name specified.
