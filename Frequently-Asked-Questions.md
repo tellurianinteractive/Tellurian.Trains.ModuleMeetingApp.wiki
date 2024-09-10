@@ -6,11 +6,12 @@ When running on screens to display the clock in the hall, on some screens all co
 
 ### Must I have a local Wi-Fi to run the clock?
 No, you don't need to set up a Wi-Fi router. The clock is accessed through your mobile phone's Internet connection, either directly or using it as a hotspot Wi-Fi for your computer. If public Wi-Fi with Internet access is available at the venue, you can use that too. 
-
-Only if there is no Internet access at all, you need to run the clock server locally, and bring a Wi-Fi router if you want others to access the clock.
+Only if there is no Internet access at all, you need to run the clock server locally.
 
 ### Can I run the clock locally?
-If you for some reason cannot use Internet, you need to run a local copy of the clock server on a computer connected to your own Wi-Fi router. Others wanting to access the clock must connect their device to the same Wi-Fi. Read more on how in [Local Installation](Local-Installation).
+If you for some reason cannot use Internet, you need to run the clock server app on a local computer. 
+Read more on how in [Local Installation](Local-Installation).
+If you want other participants to have access the clock, you have to bring a Wi-Fi router, and clock users must connect their device to the same Wi-Fi. 
 
 ### Is there only a Demo clock?
 
