@@ -1,3 +1,9 @@
+### All content does not fit on screen
+When running on screens to display the clock in the hall, on some screens all content may not fit. Check the following solutions:
+- In *settings*, check the *display time maximized*, and save.
+- It is recommended to run the clock in browser full-screen mode.
+- If full-screen 100% does not solve the problem, you can scale down your browser window until all content fit, but still run full-screen mode.
+
 ### Must I have a local Wi-Fi to run the clock?
 No, you don't need to set up a Wi-Fi router. The clock is accessed through your mobile phone's Internet connection, either directly or using it as a hotspot Wi-Fi for your computer. If public Wi-Fi with Internet access is available at the venue, you can use that too.
 
