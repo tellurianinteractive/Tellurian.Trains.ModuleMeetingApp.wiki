@@ -3,8 +3,8 @@ The manual is valid for both cloud- and local version.
 
 ## Options to run the clock
 The clock application consists of two parts:
-- The **server** that runs in the cloud and is always available, or can be run locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/Local-Installation).
 - The **client** which is the user interface that runs in your browser. 
+- The **server** that runs in the cloud and is always available, or can be run locally, see separate documentation [Installation](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/wiki/Local-Installation).
 
 ## Demo clock
 The cloud application has a *Demo clock* for demonstration and testing purposes.
