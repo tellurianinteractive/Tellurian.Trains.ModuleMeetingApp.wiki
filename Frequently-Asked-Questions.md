@@ -13,6 +13,11 @@ If you for some reason cannot use Internet, you need to run the clock server app
 Read more on how in [Local Installation](Local-Installation).
 If you want other participants to have access the clock, you have to bring a Wi-Fi router, and clock users must connect their device to the same Wi-Fi. 
 
+### How do I display the clock on several screens?
+To display the clock in the hall, there are several options that can be combined:
+- Connect to a single computer and use a VGA/HDMI-splitter to connect screens that displays in different directions.
+- Use several computers with one screen each, they can then be placed optimal around in the hall.
+- Also let users connect with their smartphones, tablets or computers to display the clock where they find convenient.
 ### Is there only a Demo clock?
 
 No, you can create and name new clocks. Follow these steps:
