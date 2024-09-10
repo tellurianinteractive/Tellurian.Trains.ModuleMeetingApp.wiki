@@ -5,7 +5,9 @@ When running on screens to display the clock in the hall, on some screens all co
 - If full-screen 100% does not solve the problem, you can scale down your browser window until all content fit, but still run full-screen mode.
 
 ### Must I have a local Wi-Fi to run the clock?
-No, you don't need to set up a Wi-Fi router. The clock is accessed through your mobile phone's Internet connection, either directly or using it as a hotspot Wi-Fi for your computer. If public Wi-Fi with Internet access is available at the venue, you can use that too.
+No, you don't need to set up a Wi-Fi router. The clock is accessed through your mobile phone's Internet connection, either directly or using it as a hotspot Wi-Fi for your computer. If public Wi-Fi with Internet access is available at the venue, you can use that too. 
+
+Only if there is no Internet access at all, you need to run the clock server locally, and bring a Wi-Fi router if you want others to access the clock.
 
 ### Can I run the clock locally?
 If you for some reason cannot use Internet, you need to run a local copy of the clock server on a computer connected to your own Wi-Fi router. Others wanting to access the clock must connect their device to the same Wi-Fi. Read more on how in [Local Installation](Local-Installation).
