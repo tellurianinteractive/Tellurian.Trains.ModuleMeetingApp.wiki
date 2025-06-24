@@ -17,8 +17,8 @@ Other ways is to reply on posts in the forums where the *Clock App* is discussed
 The app already supports many languages. 
 But if your language is missing or you think that the translation to your language can be improved,
 don't hesitate to contribute. You find translation files here:
-- https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/tree/master/src/Client/Resources
-
+- hsrc/Client/Resources
+- src/Server/Markdown
 ### Help fixing an *issue*
 Look in the [issues list](https://github.com/tellurianinteractive/Tellurian.Trains.ModuleMeetingApp/issues) if there are something you can fix. 
 
